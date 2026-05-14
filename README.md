@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋 I'm Sajid Khan
 
-<!--
-**Sajidkhan2318/Sajidkhan2318** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android Developer from India
 
-Here are some ideas to get you started:
+I build Android apps using Java, Firebase, REST APIs, AdMob and custom backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+
+- Java
+- Android Studio
+- Firebase
+- REST API
+- PHP
+- MySQL
+- AdMob
+- Meta Ads
+- RecyclerView
+- Material UI
+
+### Current Projects
+
+🚀 Ads Controller System  
+🚀 Wallpaper App  
+🚀 AI Prompt App  
+🚀 Android Utility Apps
+
+### What I build
+
+✔ API-based Android apps  
+✔ Wallpaper apps  
+✔ Firebase apps  
+✔ Ads integration systems  
+✔ Custom Android UI  
+✔ Play Store ready apps
+
+### Contact
+
+🌐 Website: https://skdevelop.fun
